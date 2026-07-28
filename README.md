@@ -14,3 +14,8 @@ Which departments require immediate hiring attention?
 Are workforce targets achievable?
 
 This dashboard supports data-driven HR decision-making through an executive-level, interactive reporting experience.
+
+## 📂 Dataset
+
+Dataset Link: 
+- <a href="https://github.com/Anushree8767/HR_Workforce_Dashboard/blob/main/HR_Workforce_Planning_Attrition_Dataset_4U_Challenge.xlsx">HR Workforce Dataset</a>
