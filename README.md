@@ -80,5 +80,27 @@ Recruitment & Workforce Planning
 Implemented ZoomCharts visuals with drill-down capabilities.
 Added dynamic KPI subtitles, conditional formatting, and interactive navigation.
 Performed validation and quality checks to ensure accurate calculations.
-🖼️ Dashboard Preview
 
+## 🖼️ Dashboard Preview
+
+<img width="1227" height="687" alt="Screenshot 2026-07-26 005903" src="https://github.com/user-attachments/assets/a05d082a-300b-4ba7-a6c0-a40c9c606200" />
+
+## 📈 Project Insights
+
+Workforce Overview
+Workforce gaps remain concentrated in selected departments, indicating targeted hiring needs.
+Headcount and FTE trends provide visibility into organizational capacity over time.
+
+Attrition & Retention
+Attrition patterns vary across departments and employee groups.
+Compensation, work-life balance, and organizational changes are key separation drivers.
+Employee engagement shows a relationship with attrition levels.
+
+Recruitment & Planning
+Recruitment progress differs across departments.
+Certain teams face larger workforce gaps and slower hiring cycles.
+Priority ranking helps HR focus on critical hiring needs.
+
+## ✅ Final Conclusion
+
+This HR Analytics Dashboard transforms complex workforce data into clear, actionable insights for HR leaders and decision-makers. By integrating workforce planning, attrition analysis, and recruitment performance into a single interactive report, the dashboard supports proactive talent management, strategic hiring, and long-term workforce readiness.
