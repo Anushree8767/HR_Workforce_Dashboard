@@ -83,7 +83,9 @@ Performed validation and quality checks to ensure accurate calculations.
 
 ## 🖼️ Dashboard Preview
 
-<img width="1227" height="687" alt="Screenshot 2026-07-26 005903" src="https://github.com/user-attachments/assets/a05d082a-300b-4ba7-a6c0-a40c9c606200" />
+<img width="1227" height="688" alt="Screenshot 2026-07-26 005714" src="https://github.com/user-attachments/assets/20b77d86-4c77-4c81-9e9d-e9a7b3f9bd02" />
+<img width="1201" height="673" alt="Screenshot 2026-07-26 004645" src="https://github.com/user-attachments/assets/ddc0c4bb-4803-4c96-9fad-e9c15dafa985" />
+<img width="1227" height="687" alt="Screenshot 2026-07-26 005903" src="https://github.com/user-attachments/assets/650f1bc1-7f7a-43e9-8864-aab07cf7fddc" />
 
 ## 📈 Project Insights
 
