@@ -20,7 +20,8 @@ This dashboard supports data-driven HR decision-making through an executive-leve
 Dataset Link: 
 - <a href="https://github.com/Anushree8767/HR_Workforce_Dashboard/blob/main/HR_Workforce_Planning_Attrition_Dataset_4U_Challenge.xlsx">HR Workforce Dataset</a>
 
-##❓ Business Questions
+## ❓ Business Questions
+
 Page 1 – Workforce Overview
 What is the current headcount and FTE?
 How does the current workforce compare with planned workforce targets?
